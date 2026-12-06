@@ -1,17 +1,21 @@
 # Usage: pip install -r requirements.txt
+#
+# Pinned rather than lower-bounded. These are the versions the 71 tests were
+# last run against, so CI fails on this project's own changes instead of on
+# the day FastAPI or pydantic ships a breaking release.
 
 # server
-fastapi >= 0.100
-uvicorn >= 0.23
-pydantic >= 2.0
-pydantic-settings >= 2.0
-python-dotenv >= 1.0
-pytz >= 2023.3
+fastapi==0.165.2
+uvicorn==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.4
+pytz==2026.6
 
 # command line client
-requests >= 2.31
-pandas >= 2.0
+requests==2.34.2
+pandas==3.1.2
 
 # tests
-pytest >= 7.4
-httpx >= 0.24
+pytest==9.2.0
+httpx==0.29.0
