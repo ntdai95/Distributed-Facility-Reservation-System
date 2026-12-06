@@ -1,5 +1,7 @@
 # Distributed Facility Reservation System
 
+![Tests](https://github.com/ntdai95/Distributed-Facility-Reservation-System/actions/workflows/tests.yml/badge.svg)
+
 This booking system for a shared equipment facility was completed by a team of four for Applied Software Engineering (MPCS 51220) at the University of Chicago and built as a FastAPI service over
 SQLite with a persistent command line client. It was written to interoperate with four
 other teams' independent implementations of one shared HTTP contract that nobody could

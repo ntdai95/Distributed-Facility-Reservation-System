@@ -1,0 +1,19 @@
+# These rules lived in the parent repository's root .gitignore before this
+# project was split out, so they have to be restated here.
+
+# SQLite stores created by running the app and the tests. reservation_system.db
+# is seeded on first run and tests/*.db are rebuilt per test session, so none
+# of them belong in version control.
+*.db
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
